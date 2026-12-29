@@ -1,0 +1,73 @@
+# ZipVoice-Distill 科技与程序员高频英文 IPA 补丁词典（无需 GPLv3 espeak-ng）
+# 用法：将本文件追加合并至 ZipVoice 的 lexicon.txt 即可在 sherpa-onnx >= 2.0.0 下正常读出科技英文词
+api ˈ e ɪ p ˈ i ˈ a ɪ
+cloudflare k l ˈ a ʊ d f l ˈ ɛ ɹ
+python p ˈ a ɪ θ ɑ n
+mcp ˈ ɛ m s ˈ i p ˈ i
+json d ʒ ˈ e ɪ s ə n
+cpu s ˈ i p ˈ i j ˈ u
+gpu d ʒ ˈ i p ˈ i j ˈ u
+npu ˈ ɛ n p ˈ i j ˈ u
+llm ˈ ɛ l ˈ ɛ l ˈ ɛ m
+asr ˈ e ɪ ˈ ɛ s ˈ ɑ ɹ
+tts t ˈ i t ˈ i ˈ ɛ s
+ocr ˈ o ʊ s ˈ i ˈ ɑ ɹ
+rag ɹ ˈ æ ɡ
+vad v ˈ i ˈ e ɪ d ˈ i
+sdk ˈ ɛ s d ˈ i k ˈ e ɪ
+cli s ˈ i ˈ ɛ l ˈ a ɪ
+gui d ʒ ˈ i j ˈ u ˈ a ɪ
+url j ˈ u ˈ ɑ ɹ ˈ ɛ l
+http ˈ e ɪ t ʃ t ˈ i t ˈ i p ˈ i
+https ˈ e ɪ t ʃ t ˈ i t ˈ i p ˈ i ˈ ɛ s
+ssh ˈ ɛ s ˈ ɛ s ˈ e ɪ t ʃ
+sql ˈ ɛ s k j ˈ u ˈ ɛ l
+yaml j ˈ æ m ə l
+html ˈ e ɪ t ʃ t ˈ i ˈ ɛ m ˈ ɛ l
+css s ˈ i ˈ ɛ s ˈ ɛ s
+github ɡ ˈ ɪ t h ˌ ʌ b
+gitlab ɡ ˈ ɪ t l ˌ æ b
+deepseek d ˈ i p s ˌ i k
+openai ˈ o ʊ p ə n ˈ e ɪ ˈ a ɪ
+chatgpt t ʃ ˈ æ t d ʒ ˈ i p ˈ i t ˈ i
+gpt d ʒ ˈ i p ˈ i t ˈ i
+claude k l ˈ ɔ d
+gemini d ʒ ˈ ɛ m ɪ n ˌ a ɪ
+qwen k j ˈ u w ˌ ɛ n
+ollama ˈ o ʊ l ˈ ɑ m ə
+vllm v ˈ i ˈ ɛ l ˈ ɛ l ˈ ɛ m
+onnx ˈ ɑ n ˌ ɛ k s
+pytorch p ˈ a ɪ t ˌ ɔ ɹ t ʃ
+huggingface h ˈ ʌ ɡ ɪ ŋ f ˌ e ɪ s
+modelscope m ˈ ɑ d ə l s k ˌ o ʊ p
+docker d ˈ ɑ k ə ɹ
+linux l ˈ ɪ n ə k s
+windows w ˈ ɪ n d o ʊ z
+macos m ˈ æ k ˈ o ʊ ˈ ɛ s
+ios ˈ a ɪ ˈ o ʊ ˈ ɛ s
+vscode v ˈ i ˈ ɛ s k ˈ o ʊ d
+nodejs n ˈ o ʊ d d ʒ ˈ e ɪ ˈ ɛ s
+markdown m ˈ ɑ ɹ k d ˌ a ʊ n
+pdf p ˈ i d ˈ i ˈ ɛ f
+mp3 ˈ ɛ m p ˈ i θ ɹ ˈ i
+wav w ˈ e ɪ v
+ram ɹ ˈ æ m
+ssd ˈ ɛ s ˈ ɛ s d ˈ i
+gb d ʒ ˈ i b ˈ i
+mb ˈ ɛ m b ˈ i
+kb k ˈ e ɪ b ˈ i
+int8 ˈ ɪ n t ˈ e ɪ t
+int4 ˈ ɪ n t f ˈ ɔ ɹ
+fp16 ˈ ɛ f p ˈ i s ˌ ɪ k s t ˈ i n
+fp32 ˈ ɛ f p ˈ i θ ˈ ɜ ɹ t i t ˈ u
+wifi w ˈ a ɪ f ˌ a ɪ
+vpn v ˈ i p ˈ i ˈ ɛ n
+dns d ˈ i ˈ ɛ n ˈ ɛ s
+cdn s ˈ i d ˈ i ˈ ɛ n
+nas ˈ ɛ n ˈ e ɪ ˈ ɛ s
+saas s ˈ æ s
+agent ˈ e ɪ d ʒ ə n t
+prompt p ɹ ˈ ɑ m p t
+token t ˈ o ʊ k ə n
+zipvoice z ˈ ɪ p v ˌ ɔ ɪ s
+sherpa ʃ ˈ ɜ ɹ p ə
